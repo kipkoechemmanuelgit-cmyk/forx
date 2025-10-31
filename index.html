@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forex Beginners Academy 💹</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <h1>Forex Beginners Academy 💹</h1>
+      <p>Learn Forex step by step — from basics to mastery</p>
+      <a href="#lessons" class="btn">Start Learning</a>
+    </header>
+
+    <p style="text-align:center; color:green; margin-top:10px;">
+      ✅ Page Loaded Successfully
+    </p>
+
+    <main id="lessons" class="lesson-section"></main>
+
+    <footer class="footer">
+      <p>Need mentorship or legit trading sources?</p>
+      <p>
+        Message us on WhatsApp:
+        <a
+          href="https://wa.me/254114706710"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          +254 114 706 710
+        </a>
+      </p>
+    </footer>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const lessons = [
+          {title: "1. Introduction to Forex", content: "Forex (Foreign Exchange) is the global marketplace for exchanging national currencies. It operates 24/5 and is the largest financial market in the world."},
+          {title: "2. How Forex Trading Works", content: "Forex trading involves buying one currency and selling another at the same time. For example, when you buy EUR/USD, you are buying the Euro and selling the Dollar."},
+          {title: "3. Currency Pairs Explained", content: "A currency pair is written like EUR/USD or GBP/JPY. The first is the base currency, and the second is the quote currency. The price shows how much of the quote currency you need to buy one unit of the base currency."},
+          {title: "4. What is a Pip?", content: "A pip is the smallest price move that a given exchange rate can make. It’s typically 0.0001 for most pairs."},
+          {title: "5. What is Leverage?", content: "Leverage allows traders to control a large position with a small amount of money. For example, 1:100 leverage means you can control $10,000 with only $100."},
+          {title: "6. Understanding Lots", content: "A standard lot is 100,000 units of the base currency. Mini and micro lots are smaller and let beginners trade with less risk."},
+          {title: "7. Risk Management Basics", content: "Never risk more than 2% of your account on a single trade. Use stop-loss orders to manage potential losses."},
+          {title: "8. Trading Psychology", content: "Emotions like fear and greed affect trading. Always follow your strategy and avoid emotional decisions."},
+          {title: "9. Types of Market Analysis", content: "There are three main types: Technical (charts & indicators), Fundamental (news & economy), and Sentiment (trader behavior)."},
+          {title: "10. Demo Trading", content: "Before trading live, start with a demo account to practice and build confidence."},
+          {title: "11. Major Currency Pairs", content: "The major currency pairs include EUR/USD, USD/JPY, GBP/USD, and USD/CHF. They are the most traded and have the highest liquidity."},
+          {title: "12. Minor Currency Pairs", content: "Minor pairs involve currencies outside the major ones, like EUR/GBP or AUD/JPY. They are less liquid and slightly more volatile."},
+          {title: "13. Exotic Currency Pairs", content: "Exotic pairs involve a major currency and a less-traded currency, like USD/TRY or EUR/SGD. They are riskier due to lower liquidity."},
+          {title: "14. Understanding Spreads", content: "The spread is the difference between the buy (ask) and sell (bid) price. Tighter spreads are better for traders."},
+          {title: "15. Market Orders vs Pending Orders", content: "A market order executes immediately at the current price. Pending orders execute only when the price reaches a specified level."},
+          {title: "16. Stop-Loss Orders", content: "A stop-loss order automatically closes a trade at a specified price to limit losses."},
+          {title: "17. Take-Profit Orders", content: "A take-profit order automatically closes a trade at a specified price to lock in profits."},
+          {title: "18. Understanding Leverage Risks", content: "High leverage increases both potential profits and potential losses. Always trade responsibly."},
+          {title: "19. Margin and Free Margin", content: "Margin is the money required to open a leveraged trade. Free margin is the unused portion of your account balance."},
+          {title: "20. Margin Calls and Stop-Outs", content: "A margin call occurs when your free margin is low, requiring you to add funds or close trades. Stop-out is when the broker automatically closes positions to prevent a negative balance."},
+          {title: "21. Understanding Charts", content: "Charts visualize price movements. The main types are line charts, bar charts, and candlestick charts."},
+          {title: "22. Candlestick Patterns", content: "Candlesticks display open, high, low, and close prices. Patterns help predict potential price movements."},
+          {title: "23. Trend Analysis", content: "Identify trends as upward, downward, or sideways. Trading with the trend increases the probability of success."},
+          {title: "24. Support and Resistance", content: "Support is a price level where demand exceeds supply. Resistance is where supply exceeds demand. Prices often bounce off these levels."},
+          {title: "25. Moving Averages", content: "Moving averages smooth price data to identify trends. Common types are SMA and EMA."},
+          {title: "26. RSI Indicator", content: "The Relative Strength Index (RSI) measures momentum and identifies overbought or oversold conditions."},
+          {title: "27. MACD Indicator", content: "MACD shows the relationship between two moving averages to indicate trend direction and momentum."},
+          {title: "28. Bollinger Bands", content: "Bollinger Bands consist of a moving average and two standard deviation lines. They help identify volatility and potential reversal points."},
+          {title: "29. Fibonacci Retracement", content: "Fibonacci retracement levels help identify potential support and resistance levels based on historical price moves."},
+          {title: "30. Economic Calendar", content: "An economic calendar shows upcoming events and data releases that can impact currency prices."},
+          {title: "31. Central Banks and Forex", content: "Central banks control monetary policy. Their actions, like interest rate changes, affect currency strength."},
+          {title: "32. Interest Rates and Forex", content: "Higher interest rates generally strengthen a currency, while lower rates weaken it."},
+          {title: "33. Inflation Impact", content: "High inflation can weaken a currency, while low inflation may strengthen it."},
+          {title: "34. GDP Reports", content: "Gross Domestic Product indicates economic health. Strong GDP growth usually supports the currency."},
+          {title: "35. Employment Data", content: "Employment figures like Non-Farm Payrolls can cause large Forex movements."},
+          {title: "36. Political Events", content: "Elections, policies, and geopolitical tensions can create volatility in Forex markets."},
+          {title: "37. Trading Sessions", content: "The Forex market has four main sessions: Sydney, Tokyo, London, and New York. Each has different volatility."},
+          {title: "38. Volatility and Liquidity", content: "High liquidity means easier trading with smaller spreads. Volatility indicates how much price moves."},
+          {title: "39. Scalping Strategy", content: "Scalping involves making small profits from minor price changes, often holding trades for seconds or minutes."},
+          {title: "40. Day Trading Strategy", content: "Day trading involves opening and closing trades within a single day to avoid overnight risk."},
+          {title: "41. Swing Trading Strategy", content: "Swing trading holds trades for several days to capture medium-term price moves."},
+          {title: "42. Position Trading Strategy", content: "Position trading involves long-term trades based on macroeconomic trends and fundamental analysis."},
+          {title: "43. Trend Following Strategy", content: "This strategy involves trading in the direction of the prevailing trend."},
+          {title: "44. Counter-Trend Trading", content: "Counter-trend trading attempts to profit from reversals against the main trend."},
+          {title: "45. Breakout Strategy", content: "Breakout trading involves entering a trade when the price breaks key support or resistance levels."},
+          {title: "46. Range Trading Strategy", content: "Range trading identifies horizontal price levels and buys at support and sells at resistance."},
+          {title: "47. Risk-Reward Ratio", content: "Always consider the potential reward vs the risk. A common ratio is 2:1."},
+          {title: "48. Position Sizing", content: "Determine trade size based on risk tolerance and account balance to manage losses."},
+          {title: "49. Compounding Profits", content: "Reinvest profits to grow your account exponentially over time."},
+          {title: "50. Trading Journal", content: "Maintain a journal to track trades, emotions, mistakes, and successes to improve."},
+          // Lessons 51-100
+          {title: "51. Understanding Forex Brokers", content: "Forex brokers facilitate trading. Choose regulated brokers with good spreads and execution."},
+          {title: "52. Choosing a Trading Platform", content: "Popular platforms include MetaTrader 4, MetaTrader 5, and cTrader. Learn their tools and features."},
+          {title: "53. Demo vs Live Accounts", content: "Demo accounts allow practice without risk. Live accounts involve real money and emotions."},
+          {title: "54. Order Execution Types", content: "Market, instant, and pending orders have different execution speeds and purposes."},
+          {title: "55. Slippage Explained", content: "Slippage occurs when an order executes at a different price than expected due to market volatility."},
+          {title: "56. Swap and Rollover", content: "Swap is interest earned or paid when holding positions overnight. It depends on currency pairs and interest rates."},
+          {title: "57. Hedging in Forex", content: "Hedging protects against adverse price movements by opening opposing positions."},
+          {title: "58. Carry Trade Strategy", content: "Carry trade profits from interest rate differentials between currencies."},
+          {title: "59. News Trading", content: "Trading based on economic news releases can be profitable but risky due to volatility."},
+          {title: "60. Trading Signals", content: "Signals provide potential entry/exit points. Always verify and understand them before trading."},
+          {title: "61. Automated Trading", content: "Use trading robots (EAs) to automate strategies. Requires testing and monitoring."},
+          {title: "62. Copy Trading", content: "Copy trades of experienced traders through social or mirror trading platforms."},
+          {title: "63. Understanding Forex Indicators", content: "Indicators provide insights into trends, momentum, and potential reversal points."},
+          {title: "64. Oscillators Explained", content: "Oscillators like RSI, Stochastic indicate overbought or oversold conditions."},
+          {title: "65. Trend Indicators", content: "Trend indicators like Moving Averages and ADX help identify direction and strength."},
+          {title: "66. Combining Indicators", content: "Use multiple indicators for confirmation, avoiding reliance on one signal."},
+          {title: "67. Price Action Trading", content: "Focus on analyzing candlestick patterns and market structure without relying heavily on indicators."},
+          {title: "68. Support and Resistance Zones", content: "Identify zones instead of exact levels for more flexible trading decisions."},
+          {title: "69. Multiple Time Frame Analysis", content: "Analyze charts on different timeframes to confirm trends and entries."},
+          {title: "70. Chart Patterns", content: "Patterns like Head & Shoulders, Double Top/Bottom indicate potential price reversals."},
+          {title: "71. Fibonacci Extensions", content: "Extensions help predict potential price targets beyond retracement levels."},
+          {title: "72. Pivot Points", content: "Pivot points help identify support/resistance levels based on previous price action."},
+          {title: "73. Harmonic Patterns", content: "Advanced price patterns like Gartley, Bat, and Crab provide precise entry and exit points."},
+          {title: "74. Elliott Wave Theory", content: "Elliott Waves analyze market cycles to predict future price movements."},
+          {title: "75. Advanced Candlestick Patterns", content: "Patterns like Doji, Hammer, Engulfing, and Morning Star indicate market sentiment."},
+          {title: "76. Trading Psychology Deep Dive", content: "Master emotions, discipline, and mindset to improve trading consistency."},
+          {title: "77. Handling Losing Streaks", content: "Accept losses, analyze mistakes, and stick to your trading plan."},
+          {title: "78. Developing a Trading Plan", content: "A solid plan includes strategy, risk management, and personal rules."},
+          {title: "79. Backtesting Strategies", content: "Test strategies on historical data to evaluate performance before live trading."},
+          {title: "80. Forward Testing", content: "Test strategies on demo accounts in real-time market conditions before committing capital."},
+          {title: "81. Trading Mentorship", content: "Learning from experienced traders accelerates skill development."},
+          {title: "82. Understanding Market Correlations", content: "Currency pairs can move together or inversely. Use correlations to manage risk."},
+          {title: "83. Trading Volatility", content: "High volatility offers opportunities but increases risk. Adapt position sizing accordingly."},
+          {title: "84. Seasonal Forex Patterns", content: "Certain months and periods show historical trends that can aid trading decisions."},
+          {title: "85. Avoiding Overtrading", content: "Stick to your plan and avoid trading too frequently due to emotion."},
+          {title: "86. Risk Management Techniques", content: "Use diversification, stop-loss, and proper lot sizing to protect your account."},
+          {title: "87. Trading Journals Advanced", content: "Include emotions, strategy notes, and reflections to improve trading decisions."},
+          {title: "88. Broker Scams to Avoid", content: "Be wary of unregulated brokers promising unrealistic profits."},
+          {title: "89. Using VPS for Trading", content: "A VPS ensures uninterrupted connection for automated trading strategies."},
+          {title: "90. Understanding Spread Betting", content: "A way to trade Forex without owning currencies, popular in some countries."},
+          {title: "91. Trading ETFs and Forex", content: "Currency ETFs allow indirect exposure to Forex markets through stock exchanges."},
+          {title: "92. Risk of Exotic Pairs", content: "Exotic pairs are more volatile, with wider spreads, suitable only for experienced traders."},
+          {title: "93. Hedging Advanced Techniques", content: "Use options and correlated pairs to hedge against market risk."},
+          {title: "94. Algorithmic Trading Basics", content: "Program trading strategies using code to automate decision-making."},
+          {title: "95. Understanding Liquidity Providers", content: "LPs facilitate Forex market access and affect spreads."},
+          {title: "96. Importance of News Feeds", content: "Reliable news feeds allow traders to react promptly to market-moving events."},
+          {title: "97. Tax Implications of Forex", content: "Understand local tax laws for Forex trading profits and reporting requirements."},
+          {title: "98. Trading Communities", content: "Participate in forums and social groups to exchange ideas and learn."},
+          {title: "99. Continuing Education", content: "Forex markets evolve. Continuous learning is key for long-term success."},
+          {title: "100. Mastery and Consistency", content: "Consistency, discipline, and risk management lead to long-term profitability in Forex trading."}
+        ];
+
+        const section = document.querySelector(".lesson-section");
+
+        lessons.forEach((lesson) => {
+          const card = document.createElement("div");
+          card.className = "lesson-card";
+          card.innerHTML = `
+            <h2>${lesson.title}</h2>
+            <p>${lesson.content}</p>
+          `;
+          section.appendChild(card);
+        });
+      });
+    </script>
+  </body>
+</html>

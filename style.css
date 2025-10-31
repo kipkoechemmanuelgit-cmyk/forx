@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(120deg, #f55151, #b3ff1c, #4ff503, #0300a5);
+  color: #333;
+}
+
+.app-container {
+  text-align: center;
+  padding: 20px;
+}
+
+.header {
+  background: #290088;
+  color: white;
+  padding: 40px 20px;
+  border-radius: 0 0 40px 40px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.lesson-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 30px;
+}
+
+.lesson-card {
+  background: rgb(238, 255, 106);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 23px 18px rgb(230, 3, 3);
+  transition: transform 0.2s ease;
+}
+
+.lesson-card:hover {
+  transform: translateY(-5px);
+}
+
+.footer {
+  background: #222;
+  color: white;
+  padding: 20px;
+  margin-top: 40px;
+  border-radius: 20px 20px 0 0;
+}
+
+.footer a {
+  color: #00ff99;
+  font-weight: bold;
+  text-decoration: none;
+}
